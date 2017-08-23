@@ -4,9 +4,9 @@
 ```cat -n [file]```   
 #### b. Apresentar os nomes dos arquivos com a extensão .java, contidos em determinado diretório, em ordem decrescente do número de linhas.  
 ```wc -l [diretório]/*.java | sort -n | tac``` ou  ```wc -l [diretório]/*.java | sort -nr```  
-#### c. Assumindo que todos os arquivos de teste possuem o sufixo **Test.java**, contar quantos desses arquivos estão presentes em um dado diretório.  
+#### c. Assumindo que todos os arquivos de teste possuem o sufixo "Test.java", contar quantos desses arquivos estão presentes em um dado diretório.  
 ```find [diretório]/ -name *Test.java  | wc -l```    
-#### d. Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres **main**.   
+#### d. Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres "main".   
 ```grep 'main' */*.java``` ou ```grep 'main' [diretório]/*.java``` para um diretório específico.
 
 ## Atividade Supervisionada:
