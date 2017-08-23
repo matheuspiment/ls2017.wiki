@@ -9,7 +9,7 @@
 #### d. Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres "main".   
 ```grep 'main' */*.java``` ou ```grep 'main' [diretório]/*.java``` para um diretório específico.
 
-## Atividade Supervisionada:
+## Atividade Supervisionada - Acrescente à wiki comandos as respostas para as seguintes questões:
 
 #### (i) qual a função do comando history? 
 #### (ii) qual o utilitário empregado para exibir a documentação de determinado comando? 
