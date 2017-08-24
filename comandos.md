@@ -7,7 +7,7 @@
 #### c. Assumindo que todos os arquivos de teste possuem o sufixo "Test.java", contar quantos desses arquivos estão presentes em um dado diretório.  
 <pre>find [diretório]/ -name *Test.java  | wc -l</pre>  
 #### d. Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres "main".   
-<pre>grep 'main' */*.java <strong>ou</strong> grep 'main' [diretório]/*.java para um diretório específico.</pre>
+<pre>grep -r 'main' */*.java <strong>ou</strong> grep 'main' [diretório]/*.java para um diretório específico.</pre>
 
 ## Atividade Supervisionada - Acrescente à wiki comandos as respostas para as seguintes questões:
 
