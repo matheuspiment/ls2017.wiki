@@ -14,7 +14,7 @@
 * Coordination & Service Discovery - 10
 * Service Management - 20
 
-## Runtime
+## Runtime - 45
 
 * Cloud-Native Storage - 21
 * Container Runtime - 5
@@ -33,7 +33,7 @@
 ## Platforms - 52
 
 * PaaS / Container Service - 39
-* Serverless / Event-based - 16
+* Serverless / Event-based - 13
 
 ## Observability & Analysis -  50
 
