@@ -1,6 +1,6 @@
 # Cloud Native Landscape
 
-## App Definition & Development - 52
+## App Definition & Development - 55
 
 * Database & Data Warehouse - 26
 * Streaming - 11
