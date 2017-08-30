@@ -7,8 +7,8 @@
 * Jenkins: O Jenkins é um servidor autônomo de automação de código aberto, que pode ser usado para automatizar todo tipo de tarefas, tais como construção, teste e implantação de software. O Jenkins pode ser instalado através de pacotes de sistema nativos, Docker, ou mesmo executar autônomo por qualquer máquina com o Java Runtime Environment instalado.
 * amazon web services: A Amazon Web Services é uma plataforma que oferece produtos, soluções e computação em nuvem. Com isso é possivel obter/contratar IaaS, PaaS e SaaS, no que diz respeito a computação, e arquivamento, hospedagem, banco de dados e ferramentas DevOps como soluções em nuvem
 * Docker: Docker é uma plataforma de contêiner (empacotam software em um formato que pode ser isolado em um sistema operacional compartilhado). Com esse "isolamento" problemas com ambiente de trabalho/compatibilidade são eliminados, uma vez que o conteiner contem as bibliotecas e configurações necessárias para que o software seja executado, diferente de máquinas virtuais que agrupam um SO completo, de forma "leve" e eficiente independente de onde o mesmo está implantado.
-* Heroku
-* GitLab
+* Heroku: O Heroku é uma Plataforma Plataforma como Serviço (PaaS) baseada em contêiner. Os desenvolvedores usam o Heroku para implantar, gerenciar e dimensionar aplicativos modernos. O Heroku é totalmente gerenciado, dando aos desenvolvedores a liberdade de se concentrar em seu produto principal sem a distração de manter servidores, hardware ou infra-estrutura.
+* GitLab: 
 * Firebase
 * MongoDB
 * openstack
