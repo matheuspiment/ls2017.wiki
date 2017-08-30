@@ -1,4 +1,21 @@
-# Cloud Native Landscape
+# Atividade - 30/08/2017
+
+#### (a) Existem 297 produtos/serviços na figura.  
+#### (b) Dois.  
+#### (c) Produtos/Serviços selecionados:
+
+* Jenkins: O Jenkins é um servidor autônomo de automação de código aberto, que pode ser usado para automatizar todo tipo de tarefas, tais como construção, teste e implantação de software. O Jenkins pode ser instalado através de pacotes de sistema nativos, Docker, ou mesmo executar autônomo por qualquer máquina com o Java Runtime Environment instalado.
+* amazon web services: A Amazon Web Services é uma plataforma que oferece produtos, soluções e computação em nuvem. Com isso é possivel obter/contratar IaaS, PaaS e SaaS, no que diz respeito a computação, e arquivamento, hospedagem, banco de dados e ferramentas DevOps como soluções em nuvem
+* Docker: Docker é uma plataforma de contêiner (empacotam software em um formato que pode ser isolado em um sistema operacional compartilhado). Com esse "isolamento" problemas com ambiente de trabalho/compatibilidade são eliminados, uma vez que o conteiner contem as bibliotecas e configurações necessárias para que o software seja executado, diferente de máquinas virtuais que agrupam um SO completo, de forma "leve" e eficiente independente de onde o mesmo está implantado.
+* Heroku
+* GitLab
+* Firebase
+* MongoDB
+* openstack
+* Bitnami
+* Google Cloud Platform
+
+# Cloud Native Landscape - 297
 
 ## App Definition & Development - 55
 
