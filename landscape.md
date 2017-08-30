@@ -29,3 +29,14 @@
 * CI / CD Security - 7
 
 ## Public Cloud - 12
+
+## Platforms - 52
+
+* PaaS / Container Service - 39
+* Serverless / Event-based - 16
+
+## Observability & Analysis -  50
+
+* Monitoring - 36
+* Logging - 9
+* Tracing - 5
