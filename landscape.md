@@ -1,7 +1,13 @@
 # Atividade - 30/08/2017
 
-#### (a) Existem 297 produtos/serviços na figura.  
-#### (b) Dois.  
+#### (a) Quantos produtos/serviços existem na figura? 
+
+Existem 297 produtos/serviços na figura. 
+ 
+#### (b) Quantos produtos/serviços você conhece?
+
+Dois.  
+
 #### (c) Produtos/Serviços selecionados:
 
 * Jenkins: O Jenkins é um servidor autônomo de automação de código aberto, que pode ser usado para automatizar todo tipo de tarefas, tais como construção, teste e implantação de software. O Jenkins pode ser instalado através de pacotes de sistema nativos, Docker, ou mesmo executar autônomo por qualquer máquina com o Java Runtime Environment instalado.
@@ -15,7 +21,7 @@
 * Bitnami: O Bitnami fornece uma biblioteca de mais de 150 aplicativos de servidor populares e ambientes de desenvolvimento que podem ser instalados em um único clique, em seu laptop, em uma máquina virtual, hospedada na nuvem ou em um recipiente.
 * Google Cloud Platform: Google Cloud Platform é a plataforma de cloud computing do Google.  Juntamente com um conjunto de ferramentas de gerenciamento modulares, fornecem uma série de serviços incluindo, computação, armazenamento de dados, análise de dados e aprendizagem de máquina. Suporta várias linguagens como Go, Java, Node.js, PHP, etc. 
 
-#### (d)
+#### (d/e/f) Para cada tópico/subtópico identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente
 
 ## App Definition & Development - 55
 
@@ -58,6 +64,6 @@
 * Logging - 9 - papertrail
 * Tracing - 5 - Appdash
 
-#### (e) 
+#### (e) Atividade Supervisionada - Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura.  
 
 A capacidade e segurança requerida para tomar uma decisão ou escolher uma opção, dentre um leque de opções, é adquirida pelo conhecimento que se tem sobre esse domínio  e sobre essas opções. Conhecer as diversas formas de se realizar algo bem como as diversas ferramentas que apoiam essa atividade é essencial para saber qual forma/método/ferramenta se aplica melhor ao domínio/atividade em questão. No contesto da engenharia de software, um decisão dessa, se errada, pode colocar por água abaixo um projeto inteiro.    
