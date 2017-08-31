@@ -15,45 +15,49 @@
 * Bitnami: O Bitnami fornece uma biblioteca de mais de 150 aplicativos de servidor populares e ambientes de desenvolvimento que podem ser instalados em um único clique, em seu laptop, em uma máquina virtual, hospedada na nuvem ou em um recipiente.
 * Google Cloud Platform: Google Cloud Platform é a plataforma de cloud computing do Google.  Juntamente com um conjunto de ferramentas de gerenciamento modulares, fornecem uma série de serviços incluindo, computação, armazenamento de dados, análise de dados e aprendizagem de máquina. Suporta várias linguagens como Go, Java, Node.js, PHP, etc. 
 
-# Cloud Native Landscape - 297
+#### (d)
 
 ## App Definition & Development - 55
 
-* Database & Data Warehouse - 26
-* Streaming - 11
-* SCM - 3
-* Registry Services - 9
-* Application Definition - 6
+* Database & Data Warehouse - 26 - MongoDB
+* Streaming - 11 - Kafka
+* SCM - 3 - GitHub
+* Registry Services - 9 - Sonatype
+* Application Definition - 6 - Bitnami
 
 ## Orchestration & Management - 35
 
-* Scheduling & Orchestration - 5
-* Coordination & Service Discovery - 10
-* Service Management - 20
+* Scheduling & Orchestration - 5 - Swarm
+* Coordination & Service Discovery - 10 - Hyperbahn
+* Service Management - 20 - Apache Thrift
 
 ## Runtime - 45
 
-* Cloud-Native Storage - 21
-* Container Runtime - 5
-* Cloud-Native Network - 19
+* Cloud-Native Storage - 21 - OpenSDS
+* Container Runtime - 5 - Ci Open
+* Cloud-Native Network - 19 - snaproute
 
 ## Provisioning - 48
 
-* Bare Metal - 6
-* Infr. Automation - 8
-* Host Management / Tooling - 6
-* CI / CD - 21
-* CI / CD Security - 7
+* Bare Metal - 6 - openstack
+* Infr. Automation - 8 - Cloudify
+* Host Management / Tooling - 6 - puppet
+* CI / CD - 21 - Travis
+* CI / CD Security - 7 - Vault
 
-## Public Cloud - 12
+## Public Cloud - 12 - Google Cloud Platform
 
 ## Platforms - 52
 
-* PaaS / Container Service - 39
-* Serverless / Event-based - 13
+* PaaS / Container Service - 39 - Heroku
+* Serverless / Event-based - 13 - Firebase
 
 ## Observability & Analysis -  50
 
-* Monitoring - 36
-* Logging - 9
-* Tracing - 5
+* Monitoring - 36 - rocana
+* Logging - 9 - papertrail
+* Tracing - 5 - Appdash
+
+#### (e) 
+
+A capacidade e segurança requerida para tomar uma decisão ou escolher uma opção, dentre um leque de opções, é adquirida pelo conhecimento que se tem sobre esse domínio  e sobre essas opções. Conhecer as diversas formas de se realizar algo bem como as diversas ferramentas que apoiam essa atividade é essencial para saber qual forma/método/ferramenta se aplica melhor ao domínio/atividade em questão. No contesto da engenharia de software, um decisão dessa, se errada, pode colocar por água abaixo um projeto inteiro.    
