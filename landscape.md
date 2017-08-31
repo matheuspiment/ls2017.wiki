@@ -6,7 +6,7 @@ Existem 297 produtos/serviços na figura.
  
 #### (b) Quantos produtos/serviços você conhece?
 
-Dois.  
+Dois. GitHub e MySQL 
 
 #### (c) Produtos/Serviços selecionados:
 
