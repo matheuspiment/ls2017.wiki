@@ -1,0 +1,9 @@
+**(a) quantas tecnologias são referenciadas nos dois documentos**
+<pre>
+<strong>Maven<strong>
+<strong>git<strong>
+<strong>Maven<strong>
+</pre>
+**(b) ambiente-se com as tecnologias citadas (o que fazem? qual a finalidade? quando é sugerido o uso delas? escreva um parágrafo para responder essas questões para pelo menos 20 tecnologias)**
+
+**(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**
