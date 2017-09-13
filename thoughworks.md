@@ -23,10 +23,13 @@
 * 77.Yarn: [yarn](https://yarnpkg.com/pt-BR/) e [tableless](https://tableless.com.br/yarn-evolucao-do-npm/)
 
 ### Linguagens & Frameworks
-* 81.Redux: []() e []()
-* 82.Avro: []() e []()
-* 83.Elixir: []() e []()
-* 93.ECMAScript 2017: []() e []()
+* 81.Redux: [redux](http://redux.js.org/) e [Geofusion](http://geofusion.tech/afinal-o-que-e-o-redux/)
+* 82.Avro: [Apache](https://avro.apache.org/docs/current/) e [IBM](https://www.ibm.com/analytics/us/en/technology/hadoop/avro/)
+* 83.Elixir: [elixir](https://elixir-lang.org/) e [GrokPodcast](http://www.grokpodcast.com/2015/01/08/episodio-125-elixir/)
+* 93.ECMAScript 2017: [Wikpedia](https://pt.wikipedia.org/wiki/ECMAScript) e [hackernoon](https://hackernoon.com/es8-was-released-and-here-are-its-main-new-features-ee9c394adf66)
 
 ## Tópicos Restantes
+* 9.Arquitetura sem servidor:
+* 16.Análise social de código
+* 31.Unity além dos jogos
 
