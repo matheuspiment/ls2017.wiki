@@ -13,20 +13,20 @@
 * 25.Módulos de segurança do linux: [Wikipedia](https://en.wikipedia.org/wiki/Linux_Security_Modules) e [elinux](http://elinux.org/Security)
 * 26.Apache Mesos: [Buteco Open Source](https://blog.butecopensource.org/apache-mesos/) e [SearchITOperations](http://searchitoperations.techtarget.com/definition/Apache-Mesos)
 * 31.Unity além dos jogos
-* 32..NET Core
+* 32..NET Core: [InfoQ](https://www.infoq.com/br/articles/conhecendo-net-core) e [Microsoft](https://msdn.microsoft.com/pt-br/library/dn878908(v=vs.110).aspx)
 
 ### Ferramentas
-* 55.fastlane
-* 56.Girafana
-* 63.Serverless Framework
-* 67.Android-x86
-* 77.Yarn
+* 55.fastlane: [fastlane](https://fastlane.tools/) e [fastlane docs](https://docs.fastlane.tools/)
+* 56.Grafana: [grafana docs](http://docs.grafana.org/) e [mundoDocker](http://www.mundodocker.com.br/tag/grafana/)
+* 63.Serverless Framework: [serverless](https://serverless.com/) e [codeship](https://serverless.com/)
+* 67.Android-x86: [android-x86](http://www.android-x86.org/) e [tecnoblog](https://tecnoblog.net/92554/android-x86-pcs-rc1/)
+* 77.Yarn: [yarn](https://yarnpkg.com/pt-BR/) e [tableless](https://tableless.com.br/yarn-evolucao-do-npm/)
 
 ### Linguagens & Frameworks
-* 81.Redux
-* 82.Avro
-* 83.Elixir
-* 93.ECMAScript 2017
+* 81.Redux: []() e []()
+* 82.Avro: []() e []()
+* 83.Elixir: []() e []()
+* 93.ECMAScript 2017: []() e []()
 
 ## Tópicos Restantes
 
