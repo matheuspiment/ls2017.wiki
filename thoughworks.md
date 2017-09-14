@@ -1,4 +1,4 @@
-# Aula 7
+# Aula 7 - 13/09/2017
 
 ## Primeira Leitura
 
