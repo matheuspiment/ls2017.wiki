@@ -10,4 +10,4 @@ A [Thoughtworks](https://www.thoughtworks.com/pt/radar/techniques/social-code-an
 
 ## 31. Unity além dos jogos:
 
-A [Thoughtworks](https://www.thoughtworks.com/pt/radar/platforms/unity-beyond-gaming) e a própria [Unity](https://www.youtube.com/watch?v=D0djcOIiUUU) abordam a utilização da plataforma para o desenvolvimento a aplicações VR e AR, abordando a engenharia, arquitetura e construção. 
+A [Thoughtworks](https://www.thoughtworks.com/pt/radar/platforms/unity-beyond-gaming) e a própria [Unity](https://www.youtube.com/watch?v=D0djcOIiUUU) abordam a utilização da plataforma para o desenvolvimento a aplicações, não apenas jogos, VR e AR, abordando a engenharia, arquitetura e construção. A plataforma atualmente é a mais importante no cenário de desenvolvimento de aplicações que requerem camada holográfica  ou outros recursos de imersão para realidade aumentada.
