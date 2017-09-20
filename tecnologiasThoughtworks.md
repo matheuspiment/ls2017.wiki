@@ -9,3 +9,5 @@ Um [artigo](https://martinfowler.com/articles/serverless.html) do Martin Fowler 
 A [Thoughtworks](https://www.thoughtworks.com/pt/radar/techniques/social-code-analysis) descreve a análise social de código como uma tarefa/atividade que enriquece a compreensão acerca da qualidade do código, cobrindo o comportamento de um desenvolvedor com a análise estrutural do código. Ferramentas como CodeScene podem ser utilizadas para automação da análise dos dados do sistema de controle de versão. 
 
 ## 31. Unity além dos jogos:
+
+A [Thoughtworks](https://www.thoughtworks.com/pt/radar/platforms/unity-beyond-gaming) e a própria [Unity](https://www.youtube.com/watch?v=D0djcOIiUUU) abordam a utilização da plataforma para o desenvolvimento a aplicações VR e AR, abordando a engenharia, arquitetura e construção. 
