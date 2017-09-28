@@ -14,6 +14,6 @@ Checkstyle pode verificar muitos aspectos do seu código-fonte. Pode encontrar p
 
 É um programa que utiliza análise estática para procurar erros no código Java, verificando mais de 400 padrões de erro que estão descritos [aqui](https://spotbugs.readthedocs.io/en/latest/bugDescriptions.html). Destre os erros estão retornos de "inadequados" de métodos, recomendações de sintaxe e utilização de métodos, operadores e objetos.
 
-# Security Bugs
+## Security Bugs
 
 É utilizado para auditoria de segurança de aplicações Java Web, podendo detectar 121 tipos de vulnerabilidades diferentes com mais de 785 assinaturas API únicas
