@@ -6,7 +6,8 @@ da **qualidade do software**.
 
 A principais funcionalidades do STAN estão relacionadas a análise de dependências, envolvendo a composição do artefato analisado, e a medição das métricas definidas, gerando relatórios e gráficos para representação das mesmas. Tudo isso de forma interativa e que não limita esse tipo de análise apenas ao desenvolvedores ou experts no assunto. 
 
-Projeto analisado: [kyriosdata/id](https://github.com/kyriosdata/id)
+Projeto analisado: [kyriosdata/id](https://github.com/kyriosdata/id)  
+As imagens unitizadas nesta wiki estão na pasta `stan`, que pode ser acessada [aqui](https://github.com/matheuspiment/ls2017/tree/master/stan)
 
 ## Análise de Dependências
 
