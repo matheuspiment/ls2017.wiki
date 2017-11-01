@@ -4,7 +4,7 @@
 65,729 linhas de código.
 
 2. Quantos “bugs” conhecidos?  
-0, porém o [bug tracker](https://jira.sonarsource.com/browse/SONARJAVA/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel) do projeto possui 23 issues, do tipo bug, abertas.
+No dashboard do projeto observamos que atualmente o mesmo possui 0 bugs, porém o [bug tracker](https://jira.sonarsource.com/browse/SONARJAVA/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel) do projeto possui 23 issues, do tipo bug, abertas.
 
 ![bug](https://user-images.githubusercontent.com/14007153/32250343-35e6c31e-be73-11e7-9209-d6d568caf869.PNG)
 
